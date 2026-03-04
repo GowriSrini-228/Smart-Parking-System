@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ParkPioneers</title>
+        <link rel="stylesheet" href="slotS.css">
+    </head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="slotS.html">Slots</a>
+            <a href="amountS.html">Amount</a>
+            <a href="helpS.html">Help</a>
+            <a href="aboutS.html">About</a>
+        </nav>
+    </header>
+    <section class="ne-vehicles">
+        <h2>Non-Electric Vehicles Parking</h2>
+        <div class="slots-container">
+            <div class="my-box">
+                <div class="slot available" id="slot1">
+                <h3>Slot 1</h3>
+                <p class="status">Status:<span id="status1">Available</span></p>
+                <p class="time-display">⏳<span id="timer1">00:00</span></p>
+                <div class="admin-controls">
+                    <input type="number" id="duration1">
+                    <button onclick="startTimer(1)">Start</button>
+                </div>
+            </div>
+            </div>
+            <div class="my-box">
+                <div class="slot available" id="slot2">
+                <h3>Slot 2</h3>
+                <p class="status">Status:<span id="status2">Available</span></p>
+                <p class="time-display">⏳<span id="timer2">00:00</span></p>
+                <div class="admin-controls">
+                    <input type="number" id="duration2">
+                    <button onclick="startTimer(2)">Start</button>
+                </div>
+            </div>
+            </div>
+            <div class="my-box">
+                <div class="slot available" id="slot3">
+                <h3>Slot 3</h3>
+                <p class="status">Status:<span id="status3">Available</span></p>
+                <p class="time-display">⏳<span id="timer3">00:00</span></p>
+                <div class="admin-controls">
+                    <input type="number" id="duration3">
+                    <button onclick="startTimer(3)">Start</button>
+                </div>
+            </div>
+            </div>
+            <div class="my-box">
+                <div class="slot available" id="slot4">
+                <h3>Slot 4</h3>
+                <p class="status">Status:<span id="status4">Available</span></p>
+                <p class="time-display">⏳<span id="timer4">00:00</span></p>
+                <div class="admin-controls">
+                    <input type="number" id="duration4">
+                    <button onclick="startTimer(4)">Start</button>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+    <div class="ev-disabled-wrapper">
+    <section class="e-vehicles">
+        <h2>Electric Vehicles Parking</h2>
+        <div class="slots-container1">
+        <div class="my-box">
+            <div class="slot available" id="slot5">
+            <h3>Slot 1</h3>
+            <p class="status">Status:<span id="status5">Available</span></p>
+            <p class="time-display">⏳<span id="timer5">00:00</span></p>
+            <div class="admin-controls">
+                    <input type="number" id="duration5">
+                    <button onclick="startTimer(5)">Start</button>
+            </div>
+        </div>
+        </div>
+        <div class="my-box">
+            <div class="slot available" id="slot6">
+            <h3>Slot 2</h3>
+            <p class="status">Status:<span id="status6">Available</span></p>
+            <p class="time-display">⏳<span id="timer6">00:00</span></p>
+            <div class="admin-controls">
+                    <input type="number" id="duration6">
+                    <button onclick="startTimer(6)">Start</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+    <section class="disabled-vehicles">
+        <h2>Disabled Vehicles Parking</h2>
+        <div class="slots-container2">
+        <div class="my-box">
+            <div class="slot available" id="slot7">
+                <h3>Slot 1</h3>
+                <p class="status">Status:<span id="status7">Available</span></p>
+                <p class="time-display">⏳<span id="timer7">00:00</span></p>
+                <div class="admin-controls">
+                    <input type="number" id="duration7">
+                    <button onclick="startTimer(7)">Start</button>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+   
+    </div>
+    <footer>
+        <p>© 2026 Smart Parking System</p>
+    </footer>
+    <script src="slotS.js"></script>
+</body>
+</html>
